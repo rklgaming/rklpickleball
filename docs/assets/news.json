@@ -1,0 +1,10 @@
+[
+ {
+  "ver": "1.6.2",
+  "md": "- `config/shared.lua`, `config/server.lua` and `server/bridge.lua` stay open in the escrowed release\n  (`escrow_ignore` in fxmanifest.lua): change any setting, text, price or framework hook yourself.\n- Updating from 1.6.1: replace every file except `data/` and your two config files (nothing in them changed)."
+ },
+ {
+  "ver": "1.6.1",
+  "md": "- **Court props and NPCs no longer spawn again and again.** Before, walking or driving along the edge of the stream\n  range built and deleted the whole court (coach, NPCs, ~12 props) at every step, and every new ground measurement\n  rebuilt it for everybody nearby. Now a court is built once when you come within `Config.StreamDistance` and removed\n  once when you are `Config.Stream.exitExtra` metres past it; a new ground height just moves it.\n- **No more duplicate NPC players.** Two match updates arriving while an NPC model loaded made two peds for one NPC\n  (the extra one was never deleted). Fixed, and a court with no snapshot asks the server once, not once per update.\n- **Nothing left behind.** A court left while it was still loading could leave a paddle stand, a net or an NPC\n  standing in the world. Every entity of a build is now tracked and deleted.\n- **Scoreboard screens**: one browser per screen for the whole session (asleep when you walk away). Before, every\n  crossing of the screen range created a new browser + texture and destroyed the old one while it was still drawn.\n- **Waits for your character**: nothing is created during the loading screen or character selection (ESX, QBCore,\n  Qbox \"player loaded\" / logout are respected).\n- Safety stop: a court that is somehow built too often is held for a minute and reported once in F8.\n- `/picklestats` prints what your client has built right now (courts, props, NPCs, builds since you joined).\n- Also included since 1.2: per-court paddle lists for the stand (pick which designs each court sells, in\n  `/pickleadmin`), client thread-safety fixes (practice loop, ground watchdog, ball draw loop)."
+ }
+]

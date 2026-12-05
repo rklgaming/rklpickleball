@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pickleball for FiveM - Guide</title>
+<meta name="description" content="Pickleball for FiveM: real ball physics refereed by the server, NPC practice, casual matches, tournaments, a 2.00-8.00 skill rating, live scoreboards, slow-motion replays and a pro shop. Install, admin and settings guide with a score caller and calculators.">
+<meta property="og:title" content="Pickleball for FiveM - the guide">
+<meta property="og:description" content="Real pickleball on your server: server referee, NPC practice, tournaments, ranking, slow-mo replays, pro shop. Interactive guide.">
+<meta property="og:image" content="https://rklgaming.github.io/rklpickleball/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#070b16">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23c6f432'/%3E%3Cg fill='%23070b16' opacity='.45'%3E%3Ccircle cx='11' cy='11' r='2.4'/%3E%3Ccircle cx='21' cy='10' r='2.4'/%3E%3Ccircle cx='16' cy='19' r='2.4'/%3E%3Ccircle cx='9' cy='21' r='2.4'/%3E%3Ccircle cx='23' cy='21' r='2.4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,700;1,800;1,900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/guide.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><span class="ball"></span><b>Pickle<span>ball</span></b><span class="ver" id="verTag"></span></a>
+    <nav class="nav" id="nav">
+      <a href="#features">Features</a>
+      <a href="#play">Play</a>
+      <a href="#caller">Score caller</a>
+      <a href="#practice">Practice</a>
+      <a href="#tournaments">Tournaments</a>
+      <a href="#ranking">Ranking</a>
+      <a href="#replays">Replays</a>
+      <a href="#shop">Pro shop</a>
+      <a href="#admin">Admin</a>
+      <a href="#install">Install</a>
+      <a href="#settings">Settings</a>
+      <a href="#help">Help</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ================================================================ HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">The pickleball minigame for FiveM</div>
+      <h1>Pickle<span>ball</span></h1>
+      <p class="lead">Put real pickleball courts anywhere on your map. Players walk up, press <kbd>E</kbd> and play: against NPCs, with friends, or in a tournament with a bracket. The server is the referee and runs the ball, so every rally is decided the same way for everyone. The big moments replay in slow motion for the whole court.</p>
+      <div class="chips">
+        <span class="chip"><b>Server</b> referee + ball physics</span>
+        <span class="chip">NPC practice, <b>4</b> levels</span>
+        <span class="chip">Ball machine, <b>6</b> drills</span>
+        <span class="chip">Tournaments <b>4 / 8 / 16</b></span>
+        <span class="chip">Rating <b>2.00 - 8.00</b></span>
+        <span class="chip">Slow-mo replays</span>
+        <span class="chip"><b>8</b> paddles, pro shop</span>
+        <span class="chip">ESX · QBCore · Qbox · standalone</span>
+      </div>
+      <div class="cta">
+        <a class="btn" href="#caller">Try the score caller</a>
+        <a class="btn btn--ghost" href="#install">Install</a>
+        <a class="btn btn--ghost" href="https://discord.gg/sBFhxRBJvX" target="_blank" rel="noopener">Discord support</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <img class="court" src="img/hero.webp" alt="A pickleball court with its net, scoreboard and paddle stand" width="1500" height="884">
+      <img class="hp p1" src="img/paddle_lime.webp" alt="" width="212" height="474">
+      <img class="hp p2" src="img/paddle_nebula.webp" alt="" width="212" height="474">
+      <img class="hp p3" src="img/paddle_coral.webp" alt="" width="212" height="474">
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 01 FEATURES -->
+<section class="sec" id="features">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">01</div><h2>What you get</h2></div>
+      <p>A whole sport in one resource: its own courts, net, scoreboards, paddle stand, 8 paddles, ball machine and 24 animations, all made for this script. Only <code>ox_lib</code> is required.</p>
+    </div>
+    <div class="grid4">
+      <div class="panel pad feat panel--lime"><div class="ico">🎾</div><h3>Real pickleball</h3><p>Official court size, singles or doubles, side-out or rally scoring, games to 11, 15 or 21, best of 1, 3 or 5.</p></div>
+      <div class="panel pad feat panel--blue"><div class="ico">⚖️</div><h3>The real rules</h3><p>The kitchen with momentum, the two-bounce rule, foot faults, wrong receiver, a serve clock and switching ends.</p></div>
+      <div class="panel pad feat panel--coral"><div class="ico">🛡️</div><h3>Server referee</h3><p>Ball physics with spin, bounce and net cord run on the server, which also checks reach, timing and rate limits.</p></div>
+      <div class="panel pad feat panel--gold"><div class="ico">🏃</div><h3>Play feel</h3><p>Footwork facing the net, a power meter while you run, forehand, backhand, volley, dink, lob and smash. PERFECT, GOOD or LATE on every hit.</p></div>
+      <div class="panel pad feat panel--lime"><div class="ico">🤖</div><h3>Practice</h3><p>A ball machine with 6 drills and target zones, or singles / doubles against NPCs on 4 levels. Friends can take an NPC's place.</p></div>
+      <div class="panel pad feat panel--blue"><div class="ico">🏆</div><h3>Tournaments</h3><p>4, 8 or 16 entries, registration timer, entry fee and prize pool, CPU fill, walkovers, matches on every court of a venue, a best-of-3 final.</p></div>
+      <div class="panel pad feat panel--coral"><div class="ico">🎬</div><h3>Slow-mo + TV</h3><p>Match point, aces and smashes replay in slow motion for the whole court. Spectators watch from 7 TV cameras with an auto director.</p></div>
+      <div class="panel pad feat panel--gold"><div class="ico">🛠️</div><h3>In-game editor</h3><p><code>/pickleadmin</code>: place courts, scoreboards, the paddle stand, the coach and NPCs with a ghost preview. No restart.</p></div>
+    </div>
+
+    <div class="grid3 gal" style="margin-top:26px">
+      <figure><div class="shot"><img src="img/ui_menu.webp" alt="The court menu" loading="lazy" width="1600" height="900"></div><figcaption>Press E at a court: practice, casual match, tournament, ranking.</figcaption></figure>
+      <figure><div class="shot"><img src="img/ui_lobby.webp" alt="The match lobby" loading="lazy" width="1600" height="900"></div><figcaption>The lobby: pick a side, fill empty spots with NPCs, set the rules.</figcaption></figure>
+      <figure><div class="shot"><img src="img/ui_hud.webp" alt="The match HUD" loading="lazy" width="1600" height="900"></div><figcaption>In a match: the score call, the power meter and the shot quality.</figcaption></figure>
+      <figure><div class="shot"><img src="img/ui_result.webp" alt="The match result" loading="lazy" width="1600" height="900"></div><figcaption>After the match: games, points, the new rating and the rewards.</figcaption></figure>
+      <figure><div class="shot"><img src="img/ui_tourney.webp" alt="The tournament bracket" loading="lazy" width="1600" height="900"></div><figcaption>Tournaments: registration, the bracket, the courts each match is called to.</figcaption></figure>
+      <figure><div class="shot"><img src="img/ui_ranking.webp" alt="The ranking" loading="lazy" width="1600" height="900"></div><figcaption>The ranking and your profile: rating, history, streaks, titles.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 02 PLAY -->
+<section class="sec" id="play">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">02</div><h2>How to play</h2></div>
+      <p>Walk up to a court and press <kbd>E</kbd> (or use ox_target on the net). Look where you want the ball to go: the landing target follows your camera. Hold a shot key and your player swings by himself when the ball reaches you; the longer you hold, the more power (and risk).</p>
+    </div>
+    <div class="grid2">
+      <div class="panel pad panel--lime">
+        <h3>Controls</h3>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><th>Key</th><th>Shot</th></tr>
+          <tr><td><kbd>LMB</kbd></td><td><b>Drive.</b> Becomes a <b>volley</b> before the bounce and a <b>smash</b> when the ball is above your head.</td></tr>
+          <tr><td><kbd>RMB</kbd></td><td><b>Soft:</b> a dink near the kitchen, a drop shot from far, a reset on a volley.</td></tr>
+          <tr><td><kbd>SHIFT</kbd> + <kbd>LMB</kbd></td><td><b>Lob</b> over the players at the kitchen.</td></tr>
+          <tr><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd></td><td>Court footwork, always facing the net. The power meter fills while you run.</td></tr>
+          <tr><td><kbd>V</kbd></td><td>Court camera behind your baseline (on / off).</td></tr>
+          <tr><td><kbd>H</kbd></td><td>Show / hide the controls strip.</td></tr>
+          <tr><td><kbd>BACKSPACE</kbd></td><td>Hold <span id="leaveHold">2</span> s in a match to forfeit. In practice a tap leaves.</td></tr>
+        </table></div>
+        <p class="mini" style="margin-top:12px">Full power takes <b id="chargeTime">0.9</b> s of holding. Let go and the shot stays armed for <b id="armTime">0.6</b> s, so a quick tap is a soft touch. When a volley would be a fault (in the kitchen, or the two-bounce rule), the swing waits for the bounce by itself.</p>
+      </div>
+      <div class="panel pad panel--blue">
+        <h3>The serve</h3>
+        <p>Hold <kbd>LMB</kbd> and let go: an underhand serve, aimed with the camera into the service court across. You have <b id="serveTime">10</b> seconds after the score is called; when the clock runs out a soft serve is hit for you.</p>
+        <h4>Shot quality</h4>
+        <p>Every hit is judged on where the ball meets the paddle: <b class="lime">PERFECT</b>, <b class="blue">GOOD</b> or <b class="coral">LATE</b>. A clean contact goes where you aimed; a late one sprays.</p>
+        <h4>Where you can reach</h4>
+        <p class="mini" style="margin:0">The ball must come within <b id="reach">1.35</b> m of you, up to <b id="reachUp">2.55</b> m high for a smash. The server checks every hit.</p>
+      </div>
+    </div>
+
+    <div class="panel pad" style="margin-top:18px">
+      <h3>The rules the referee calls</h3>
+      <div class="grid3" id="rulesList"></div>
+    </div>
+
+    <div class="grid2" style="margin-top:18px">
+      <figure><div class="shot"><img src="img/ui_serve.webp" alt="Serving" loading="lazy" width="1600" height="900"></div><figcaption>The serve: the score call, the serve clock and the target in the service court.</figcaption></figure>
+      <figure><div class="shot"><img src="img/ui_hud.webp" alt="A rally" loading="lazy" width="1600" height="900"></div><figcaption>A rally: the power meter, the shot name and its quality.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 03 SCORE CALLER -->
+<section class="sec" id="caller">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">03</div><h2>Score caller</h2></div>
+      <p>New to pickleball scoring? This is the script's own scoring code, running in your browser. Pick who wins each rally and watch the call, the server and who stands where, exactly as the referee does it in game.</p>
+    </div>
+    <div class="caller">
+      <div class="panel pad">
+        <div class="ctrl-row">
+          <div class="seg" id="cFormat"><button data-v="doubles" class="on">Doubles</button><button data-v="singles">Singles</button></div>
+          <div class="seg" id="cScoring"><button data-v="sideout" class="on">Side-out</button><button data-v="rally">Rally</button></div>
+          <div class="seg" id="cPoints"><button data-v="11" class="on">11</button><button data-v="15">15</button><button data-v="21">21</button></div>
+        </div>
+        <svg class="court-svg" id="courtSvg" viewBox="0 0 820 380" role="img" aria-label="Court diagram: who serves, who receives"></svg>
+        <p class="mini" style="margin:8px 0 0">Seen from above. <span class="lime">Team Lime</span> plays the left half, <span class="coral">Team Coral</span> the right half. The shaded strips beside the net are the kitchens. Teams change ends after each game in game; here they stay put.</p>
+      </div>
+      <div class="panel pad panel--lime">
+        <div class="mini">The call before the serve</div>
+        <div class="call" id="cCall">0 - 0 - 2</div>
+        <div class="call-sub" id="cSub"></div>
+        <div class="scorebox">
+          <div><small class="lime">Team Lime</small><strong id="cScoreA">0</strong></div>
+          <div><small class="coral">Team Coral</small><strong id="cScoreB">0</strong></div>
+        </div>
+        <div class="rally-btns">
+          <button class="rb-a" id="cWinA">Lime wins the rally</button>
+          <button class="rb-b" id="cWinB">Coral wins the rally</button>
+        </div>
+        <div class="ctrl-row">
+          <button class="btn btn--ghost btn--small" id="cUndo">Undo</button>
+          <button class="btn btn--ghost btn--small" id="cReset">New game</button>
+        </div>
+        <ul class="log" id="cLog"></ul>
+      </div>
+    </div>
+    <div class="note note--lime"><b>How it reads</b><span>The call is <i>server's score - receiver's score - server number</i>. In traditional (side-out) doubles only the serving team scores and each team has two servers; the game starts at <b>0-0-2</b> so the first team gets one server only. In rally scoring every rally is a point and the call has two numbers. A game is won by <span id="winByTxt">2</span> clear points.</span></div>
+  </div>
+</section>
+
+<!-- ================================================================ 04 PRACTICE -->
+<section class="sec" id="practice">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">04</div><h2>Practice</h2></div>
+      <p>Practice is never rated and never paid, so players can learn in peace. An NPC practice ends by itself after <b id="idleTimeout">120</b> s without a hit. <span id="friendsTxt">Friends can walk up and take an NPC's place in a running practice.</span></p>
+    </div>
+    <div class="grid3" id="modesGrid"></div>
+
+    <h3 style="margin-top:34px">NPC levels</h3>
+    <div class="panel"><div class="tbl-wrap"><table class="tbl" id="levelsTbl"></table></div></div>
+    <p class="mini">Reaction: how long the NPC needs to start moving. Errors: the chance of a missed or poor shot. NPC names come from a list you can change (<span id="cpuNames"></span>).</p>
+
+    <div class="grid2" style="margin-top:26px">
+      <div>
+        <h3>Ball machine drills</h3>
+        <div class="panel"><div class="tbl-wrap"><table class="tbl" id="drillsTbl"></table></div></div>
+        <p class="mini"><span id="ballsTxt">20</span> balls per drill. Each ball that lands in the target zone counts; your best percentage per drill is saved in your profile.</p>
+      </div>
+      <figure><div class="shot"><img src="img/ui_machine.webp" alt="The ball machine drill" loading="lazy" width="1600" height="900"></div><figcaption>A drill: the target zone on the far side, the balls fed and on target, the last ball's result.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 05 MATCHES + TOURNAMENTS -->
+<section class="sec" id="tournaments">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">05</div><h2>Matches &amp; tournaments</h2></div>
+      <p>Casual matches start from a lobby at the court. Tournaments are made by admins (or by players, if you allow it) and fill every court of a venue at the same time.</p>
+    </div>
+    <div class="grid2">
+      <div class="panel pad panel--lime">
+        <h3>Casual matches</h3>
+        <ul class="ticks">
+          <li>Open a lobby at the court: singles or doubles, the points, the number of games and the scoring.</li>
+          <li>Players join a side; empty spots can be filled with NPCs of any level.</li>
+          <li>A lobby nobody starts closes after <b id="lobbyTimeout">10 min</b>, and one whose players walk away closes too.</li>
+          <li>A player who walks more than <b id="maxLeave">25</b> m away forfeits after <b id="leaveGrace">20</b> s.</li>
+        </ul>
+        <h4>Rewards (config/server.lua)</h4>
+        <dl class="kv" id="matchRewards"></dl>
+      </div>
+      <div class="panel pad panel--blue">
+        <h3>Tournaments</h3>
+        <ul class="ticks">
+          <li>An admin opens registration in <code>/pickleadmin</code> at a court: singles or doubles, the bracket size, the registration time, the entry fee. Every court of that venue plays it.</li>
+          <li>Registration runs for <b id="regTime">3 min</b>; players sign up at any court of the venue. The fee is taken now and refunded if it is cancelled (offline players get it when they are back).</li>
+          <li>The bracket starts. Empty spots are filled with CPU players; CPU against CPU is decided at once by level.</li>
+          <li>Each match is called to a free court. A player who is not there within <b id="noShow">90</b> s loses by walkover.</li>
+          <li>The final is best of <b id="finalGames">3</b>, then the champion ceremony and a server announcement.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 style="margin-top:34px">Prize calculator</h3>
+    <div class="grid2">
+      <div class="panel pad">
+        <div class="grid2">
+          <div class="field"><label for="tFormat">Format</label><select id="tFormat"><option value="doubles">Doubles</option><option value="singles">Singles</option></select></div>
+          <div class="field"><label for="tSize">Bracket size</label><select id="tSize"></select></div>
+          <div class="field"><label for="tHumans">Players who register</label><input type="number" id="tHumans" min="0" value="10"></div>
+          <div class="field"><label for="tFee">Entry fee ($)</label><input type="number" id="tFee" min="0" step="100" value="1000"></div>
+        </div>
+        <p class="mini" style="margin:4px 0 0">The pool is every fee paid. 1st gets <span id="split1">60</span> %, 2nd <span id="split2">30</span> %, the two semi-finalists share <span id="split3">10</span> %. The place rewards from <code>config/server.lua</code> are paid on top, if at least <span id="minHumans">2</span> players registered.</p>
+      </div>
+      <div class="panel pad panel--gold">
+        <div class="mini">Prize pool</div>
+        <div class="out" id="tPool">$0</div>
+        <p class="mini" id="tInfo" style="margin:4px 0 10px"></p>
+        <div class="tbl-wrap"><table class="tbl" id="tTable"></table></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 06 RANKING -->
+<section class="sec" id="ranking">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">06</div><h2>Ranking</h2></div>
+      <p>Every character gets a skill rating from 2.00 to 8.00, like a real league. Inside it is Elo: beat a stronger player and you climb more, lose to a weaker one and you drop more. <code>/<span class="cmd-ranking">pickleranking</span></code> opens the ranking anywhere.</p>
+    </div>
+    <div class="grid2">
+      <div class="panel pad">
+        <h3>Rating calculator</h3>
+        <div class="grid2">
+          <div class="field"><label for="rMe">Your rating</label><input type="number" id="rMe" min="0.5" max="9" step="0.01" value="3.50"></div>
+          <div class="field"><label for="rOpp">Opponents' rating (average)</label><input type="number" id="rOpp" min="0.5" max="9" step="0.01" value="3.80"></div>
+          <div class="field"><label for="rMatches">Matches you played before</label><input type="number" id="rMatches" min="0" value="4"></div>
+          <div class="field"><label for="rDiff">Point difference per game</label><input type="number" id="rDiff" min="0" max="21" value="4"></div>
+        </div>
+        <div class="seg" id="rWon"><button data-v="1" class="on">You win</button><button data-v="0">You lose</button></div>
+      </div>
+      <div class="panel pad panel--lime">
+        <div class="grid2">
+          <div><div class="mini">New rating</div><div class="big-num" id="rNew">3.50</div><div class="mini" id="rDelta"></div></div>
+          <div><div class="mini">Chance to win before the match</div><div class="big-num" id="rExp" style="color:var(--blue)">50%</div></div>
+        </div>
+        <p class="mini" id="rWhy" style="margin:14px 0 0"></p>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:18px">
+      <div class="panel pad">
+        <h3>What counts</h3>
+        <ul class="ticks">
+          <li>New characters start at <b id="startRating">3.50</b>.</li>
+          <li>Casual and tournament matches between players are rated. Practice never is; matches with NPC players only when <code>Config.CPU.rated = true</code> (off by default).</li>
+          <li>The first <b id="provisional">10</b> matches move the rating faster, so new players find their level quickly.</li>
+          <li>A bigger win moves the rating a little more (up to 1.5 times).</li>
+          <li>The profile keeps wins, losses, win rate, streaks, tournament titles, the last 10 matches and drill records.</li>
+        </ul>
+      </div>
+      <figure><div class="shot"><img src="img/ui_ranking.webp" alt="The ranking" loading="lazy" width="1600" height="900"></div><figcaption>The ranking: top <span id="rankTop">50</span>, sorted by rating, wins or titles, and your own profile.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 07 REPLAYS + TV -->
+<section class="sec" id="replays">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">07</div><h2>Slow-mo &amp; broadcast</h2></div>
+      <p>After a big moment the deciding shot is replayed as a short scene: letterbox, a title card, the players back where they stood, a camera that follows the ball to the landing spot. Everybody at the court sees it at the same time and the next serve waits for it.</p>
+    </div>
+    <div class="grid2">
+      <div class="panel pad panel--coral">
+        <h3>What starts a replay</h3>
+        <div class="tbl-wrap"><table class="tbl" id="smTbl"></table></div>
+        <dl class="kv" id="smKv" style="margin-top:14px"></dl>
+      </div>
+      <figure><div class="shot"><img src="img/ui_scene.webp" alt="A slow-motion replay" loading="lazy" width="1600" height="900"></div><figcaption>A replay: the title card and the letterbox. <kbd>SPACE</kbd> skips it on your own screen.</figcaption></figure>
+    </div>
+    <div class="grid2" style="margin-top:18px">
+      <figure><div class="shot"><img src="img/ui_tv.webp" alt="Broadcast view" loading="lazy" width="1600" height="900"></div><figcaption>Broadcast view: the match full screen with the camera name and the score.</figcaption></figure>
+      <div class="panel pad panel--blue">
+        <h3>Broadcast view</h3>
+        <p>Spectators within <b id="tvRange">45</b> m of a live match press <kbd>E</kbd> or type <code>/<span class="cmd-tv">pickletv</span></code> and watch it full screen. An automatic director cuts like TV: a close-up of the server, the main camera in the rally, extra angles in long rallies, the point winner, the champions.</p>
+        <div class="tbl-wrap"><table class="tbl" id="camTbl"></table></div>
+        <p class="mini" id="tvKeys" style="margin-top:10px"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 08 PRO SHOP -->
+<section class="sec" id="shop">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">08</div><h2>The pro shop</h2></div>
+      <p>A PRO SHOP stand beside every court, with the paddles hanging on its hooks. Players press <kbd>E</kbd> at it and pick the paddle they play with: free, or bought once if you give it a price. The choice is saved per character and used in every match, practice, tournament and replay.</p>
+    </div>
+    <div class="stand-row">
+      <img src="img/stand.webp" alt="The paddle stand" loading="lazy" width="616" height="843">
+      <div>
+        <div class="paddles" id="paddles"></div>
+        <div class="note"><b>Per court</b><span>In <code>/pickleadmin</code> → the court → <i>Paddle stand</i> you pick which designs that court sells, in your order (the first 8 hang on its hooks). A court with none picked sells the whole list. Prices are paid from <code id="shopAccount">money</code>. "Use team colour" goes back to the lime / coral team paddles.</span></div>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:22px">
+      <figure><div class="shot"><img src="img/ui_shop.webp" alt="The paddle picker" loading="lazy" width="1600" height="900"></div><figcaption>The paddle picker at the stand.</figcaption></figure>
+      <div class="panel pad">
+        <h3>Scoreboards</h3>
+        <div style="display:flex;gap:18px;align-items:center">
+          <img src="img/board.webp" alt="The digital scoreboard" loading="lazy" width="427" height="712" style="width:130px;flex:none;filter:drop-shadow(0 12px 16px rgba(0,0,0,.5))">
+          <p style="margin:0">A digital scoreboard beside every court shows the live score, the score call and the tournament, readable from <b id="sbDist">70</b> m. Its title (<code id="sbTitle">RKL PICKLEBALL</code>) is yours to change in <code>Config.Scoreboard</code>. Courts come in <b id="courtCount">4</b> colours: <span id="courtList"></span>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 09 ADMIN -->
+<section class="sec" id="admin">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">09</div><h2>Admin</h2></div>
+      <p>Everything about the courts is done in game with <code>/<span class="cmd-admin">pickleadmin</span></code>. Changes show at once for everyone; no restart.</p>
+    </div>
+    <div class="grid2">
+      <div class="panel pad panel--lime">
+        <h3>The court editor</h3>
+        <ul class="ticks">
+          <li><b>New court</b> where you stand: your feet are the net centre, your camera looks towards Team Coral's side.</li>
+          <li><b>Place</b> the court, the scoreboard, the paddle stand, the coach and up to 16 scenery NPCs with the crosshair: a see-through ghost follows where you look.</li>
+          <li>Per court: name, colour, venue (courts of one venue share tournaments), the NPC levels and practice modes it offers, the blip, the stand's designs.</li>
+          <li><b>Measure the ground again</b> if a court floats or sinks; <b>stop</b> a running match; create, start and cancel <b>tournaments</b>.</li>
+          <li>The draft is shown in the world until you save it. <b>Walk</b> mode lets you look around; <kbd id="focusKey">F6</kbd> brings the editor back.</li>
+        </ul>
+      </div>
+      <div class="panel pad panel--blue">
+        <h3>Placing keys</h3>
+        <div class="tbl-wrap"><table class="tbl">
+          <tr><td><kbd>LMB</kbd> / <kbd>ENTER</kbd></td><td>Put it down</td></tr>
+          <tr><td><kbd>RMB</kbd> / <kbd>BACKSPACE</kbd></td><td>Cancel</td></tr>
+          <tr><td>Mouse wheel, <kbd>Q</kbd> / <kbd>E</kbd></td><td>Turn it (hold <kbd>SHIFT</kbd> for 1° steps)</td></tr>
+          <tr><td><kbd>PAGE UP</kbd> / <kbd>PAGE DOWN</kbd></td><td>Up / down by <span id="zStep">0.05</span> m</td></tr>
+          <tr><td><kbd>G</kbd></td><td>Face it towards you</td></tr>
+        </table></div>
+        <h4>Who is an admin</h4>
+        <ul class="ticks" style="margin:0">
+          <li>Anyone allowed the ace <code id="adminAce">group.admin</code>: add <code>add_ace group.admin group.admin allow</code> to server.cfg and your admins are in.</li>
+          <li>Or a framework group: <span id="adminGroups"></span> (ESX group, QBCore permission, Qbox group ace).</li>
+          <li>Both are set in <code>config/server.lua</code>. The server console always is.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid2" style="margin-top:18px">
+      <figure><div class="shot"><img src="img/ui_admin.webp" alt="The court editor" loading="lazy" width="1600" height="900"></div><figcaption>The court editor: the court list, the place buttons and the court settings.</figcaption></figure>
+      <div class="panel pad" id="commands">
+        <h3>Commands</h3>
+        <div class="tbl-wrap"><table class="tbl" id="cmdTbl"></table></div>
+        <p class="mini" style="margin-top:10px">Every command name can be changed in <code>config/shared.lua</code>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================ 10 INSTALL -->
+<section class="sec" id="install">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">10</div><h2>Install</h2></div>
+      <p>About five minutes. Click a step to tick it; this page remembers your ticks.</p>
+    </div>
+    <ol class="steps" id="steps">
+      <li data-k="oxlib"><h3>ox_lib</h3>Make sure <a href="https://github.com/overextended/ox_lib" target="_blank" rel="noopener">ox_lib</a> is installed and started. Optional: ESX Legacy, QBCore or Qbox (found by itself), ox_target, ox_inventory (item rewards). No SQL.</li>
+      <li data-k="folder"><h3>Copy the folder</h3>Put <code>rklpickleball</code> in your <code>resources</code> folder. Keep the folder name.</li>
+      <li data-k="cfg"><h3>server.cfg</h3>Start it after ox_lib and your framework:
+<pre>ensure ox_lib
+ensure es_extended   # or qb-core / qbx_core, if you use one
+ensure rklpickleball</pre></li>
+      <li data-k="ace"><h3>Admins</h3>On ESX, QBCore and Qbox the admin groups in <code>config/server.lua</code> already work. Otherwise (or as well) let the members of <code>group.admin</code> in:
+<pre>add_ace group.admin group.admin allow</pre></li>
+      <li data-k="restart"><h3>Restart the whole server</h3>The courts, paddles and animations are streamed by the resource, so the first start needs a full server restart (not only <code>ensure</code>).</li>
+      <li data-k="court"><h3>Play</h3>Visit the example court at Fort Zancudo (<code>Config.Courts.zancudo</code>), or stand where you want one and make it with <code>/pickleadmin</code> → New court.</li>
+      <li data-k="tune"><h3>Make it yours</h3>Rules, prices, rewards, texts and colours: use the <a href="#settings">settings builder</a> below, or edit <code>config/shared.lua</code> and <code>config/server.lua</code>.</li>
+    </ol>
+    <div class="note note--coral"><b>Updating</b><span>Never overwrite <code>rklpickleball/data/</code>: it holds your courts, measured ground, ranking and owned paddles. Replace every other file, then copy your own changes back into the config files.</span></div>
+  </div>
+</section>
+
+<!-- ================================================================ 11 SETTINGS -->
+<section class="sec" id="settings">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">11</div><h2>Settings builder</h2></div>
+      <p>Change what you like below; only the settings you change are written. Paste the lines at the <b>end</b> of the file named above each box: they override the values above them, so your changes stay in one place.</p>
+    </div>
+    <div class="grid3" id="sbGroups"></div>
+    <div class="grid2 sb-out" style="margin-top:18px">
+      <div class="panel pad">
+        <h4>End of config/shared.lua</h4>
+        <div class="copy"><pre id="sbShared"></pre><button class="btn btn--small" data-copy="sbShared">Copy</button></div>
+      </div>
+      <div class="panel pad">
+        <h4>End of config/server.lua</h4>
+        <div class="copy"><pre id="sbServer"></pre><button class="btn btn--small" data-copy="sbServer">Copy</button></div>
+      </div>
+    </div>
+    <div class="ctrl-row" style="margin-top:12px"><button class="btn btn--ghost btn--small" id="sbReset">Back to the defaults</button></div>
+    <div class="note"><b>Open files</b><span><code>config/shared.lua</code>, <code>config/server.lua</code> and <code>server/bridge.lua</code> (frameworks, admins, money) stay open and editable; the rest is protected by Cfx asset escrow. Every text players see is in <code>Config.Text</code>, the UI colours in <code>Config.UI.theme</code>. Hooks for your own scripts: <code>CanJoin</code>, <code>OnMatchFinished</code>, <code>OnTournamentFinished</code> (server) and <code>Config.Hooks.onStart / onStop</code> (client).</span></div>
+  </div>
+</section>
+
+<!-- ================================================================ 12 HELP -->
+<section class="sec" id="help">
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="num">12</div><h2>Help</h2></div>
+      <p>Still stuck? Open a ticket on <a href="https://discord.gg/sBFhxRBJvX" target="_blank" rel="noopener">Discord</a> with the line from F8 or the server console.</p>
+    </div>
+    <div class="grid2">
+      <div>
+        <details><summary>The court, the net or the paddles are missing</summary><div>The models are streamed by the resource. After the first install or an update, restart the whole server, not only the resource. Check that <code>rklpickleball</code> starts after <code>ox_lib</code> and that F8 shows no error from it.</div></details>
+        <details><summary>No E prompt at the court</summary><div><code>Config.Interaction</code> is <code>'both'</code> by default: the E prompt within <span class="cfg-interact">4</span> m of the court lines and the ox_target eye on the net. Set <code>'key'</code> if you do not use ox_target, or <code>'target'</code> for the eye only.</div></details>
+        <details><summary>A window is stuck on my screen</summary><div>Type <code>/<span class="cmd-reset">pickleui</span></code>: it closes every pickleball window and gives the mouse back.</div></details>
+        <details><summary>I cannot open /pickleadmin</summary><div>You need one of the framework groups in <code>ServerConfig.AdminGroups</code> (ESX group, QBCore permission, Qbox group), or the ace in <code>ServerConfig.AdminAce</code>: <code>add_ace group.admin group.admin allow</code> in server.cfg, with your identifier in <code>group.admin</code>. Note that <code>command allow</code> alone does not grant that ace.</div></details>
+        <details><summary>Nobody got paid for a match</summary><div>Casual rewards are paid only when both teams have a human player (<code>vsCpu = false</code>), after at least <span class="cfg-minRallies">6</span> rallies, and once per <span class="cfg-cooldown">5 minutes</span> per character. A quick forfeit gets nothing. Money goes through your framework, or ox_inventory's <code>money</code> item without one.</div></details>
+        <details><summary>My rating did not change</summary><div>Practice is never rated, and matches with NPC players are not rated unless <code>Config.CPU.rated = true</code>.</div></details>
+        <details><summary>A court floats or sinks into the ground</summary><div>The pad is measured from close by and checked again by a watchdog. If the map under it changed, open <code>/pickleadmin</code> → the court → <b>Measure the ground again</b>, or move it a little.</div></details>
+      </div>
+      <div>
+        <details><summary>How heavy is it?</summary><div>A court's props and NPCs are built once when a player comes within <span class="cfg-stream">120</span> m and removed once they leave (ox_lib points, no loop per court). Nothing is made during the loading screen, and the scoreboard uses one browser per screen for the whole session. <code>/picklestats</code> prints in F8 what your client has built right now.</div></details>
+        <details><summary>A data file is broken</summary><div>A file in <code>data/</code> that cannot be read is kept as <code>&lt;name&gt;.corrupt-&lt;time&gt;.json</code> and never overwritten. Fix or delete it and restart.</div></details>
+        <details><summary>How do I reset the ranking?</summary><div>Stop the resource, delete <code>data/players.json</code>, start it again. Note: that file also holds the owned paddles.</div></details>
+        <details><summary>Can I change the texts, colours or language?</summary><div>Yes: every text is in <code>Config.Text</code> (and <code>Config.PaddleShop.text</code>, <code>Config.SlowMo.titles</code>), the colours in <code>Config.UI.theme</code>, the team names and colours in <code>Config.Teams</code>.</div></details>
+        <details><summary>Can players start their own tournaments?</summary><div>Set <code>Config.Tournament.allowPlayers = true</code>. Otherwise only admins can.</div></details>
+        <details><summary>Entry fees of a cancelled tournament</summary><div>They are refunded. A player who was offline gets the money automatically the next time they join (kept in <code>data/refunds.json</code>).</div></details>
+      </div>
+    </div>
+
+    <div class="grid2" style="margin-top:26px">
+      <div class="panel pad">
+        <h3>How it works</h3>
+        <ul class="ticks">
+          <li><b>Server:</b> runs every match: the ball (spin, bounce, net cord), the score, the faults, the NPC players. It checks every hit (reach, timing, rate limits), so a client cannot hand itself points.</li>
+          <li><b>Clients:</b> draw the ball and play the swings; your shot is sent with your aim and power, the server decides the rest.</li>
+          <li><b>Courts:</b> built as local props near each player. Your courts, the measured ground, the ranking and owned paddles are saved in the resource's <code>data/</code> folder. No SQL.</li>
+          <li><b>Animations:</b> 24 own clips: a two-handed ready stance, an underhand serve, full-body swings when standing, upper-body swings on the run, celebrate and dejected.</li>
+        </ul>
+      </div>
+      <div class="panel pad news" id="news"><h3 style="color:var(--text)">Changelog</h3></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>Pickleball is made by <b>RKL Gaming</b>. This repository holds the guide only.</span>
+    <span>Pictures: the script's own screens and models. Fonts: Barlow Condensed and Inter (SIL OFL 1.1).</span>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/guide.js"></script>
+</body>
+</html>
