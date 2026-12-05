@@ -1,5 +1,9 @@
 [
  {
+  "ver": "1.6.3",
+  "md": "- **Clearer aim marker**: a see-through disc with a solid ring and a white centre dot where the ball will land (green =\n  in, red = out), bigger than before (`Config.Controls.targetMarker.size` 0.85).\n- **Thin guide lines** (`Config.Controls.guide`): a dashed line on the court from you to the marker, and while you hold\n  a shot key (or serve) the flight that shot takes from where you stand at the meter's power. `guide = false` turns\n  them off; `line` / `arc` each on their own.\n- **The ball machine stays at the court**: it stands parked beside the far baseline (`Config.Practice.machinePark`, court\n  space) and rolls onto the court while somebody runs a drill, then back. Before, it only existed during your drill and\n  vanished when you stopped. Everybody nearby sees it on the court during a drill. `machinePark = false` = the old way.\n- Updating from 1.6.2: replace every file except `data/`. In `config/shared.lua` the new `guide` and `machinePark`\n  lines are optional (the defaults above apply without them)."
+ },
+ {
   "ver": "1.6.2",
   "md": "- `config/shared.lua`, `config/server.lua` and `server/bridge.lua` stay open in the escrowed release\n  (`escrow_ignore` in fxmanifest.lua): change any setting, text, price or framework hook yourself.\n- Updating from 1.6.1: replace every file except `data/` and your two config files (nothing in them changed)."
  },
